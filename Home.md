@@ -1,0 +1,200 @@
+Software Requirements Specification
+for
+Wellness Support Center
+ 
+
+
+Prepared by <br>
+Group Name: Healers (Team 10) <br>
+Upkar Singh
+109965602
+upkarsingh@mail.fresnostate.edu <br>
+Pranav Arora
+110663117
+pranavarora99@mail.fresnostate.edu <br>
+Ben Corrales
+<student #>
+benten559@mail.fresnostate.edu <br>
+Vraj Mistry
+109951458
+mistryvraj98@mail.fresnostate.edu <br>
+Angel Valdez
+<student #>
+<e-mail>
+
+Instructor:
+Dr Alex Lui
+Course:
+CSCI 150
+Lab Section:
+Section 2 - Thursday (3:30 - 4:20PM)
+Teaching Assistant:
+Joshly Johnson
+Date:
+November 2, 2020
+Contents
+ 
+CONTENTS    II
+REVISIONS    II
+1    INTRODUCTION    1
+1.1    Document Purpose    1
+1.2    Product Scope    1
+1.3    Intended Audience and Document Overview     1
+1.4    Definitions, Acronyms and Abbreviations    1
+1.5    Document Conventions    1
+1.6    References and Acknowledgments    2
+2    OVERALL DESCRIPTION    2
+2.1    Product Overview    2
+2.2    Product Functionality    3
+2.3    Design and Implementation Constraints    3
+2.4    Assumptions and Dependencies    3
+3    SPECIFIC REQUIREMENTS    4
+3.1    External Interface Requirements    4
+3.2    Functional Requirements    4
+3.3    Use Case Model    5
+4    OTHER NON-FUNCTIONAL REQUIREMENTS    6
+4.1    Performance Requirements    6
+4.2    Safety and Security Requirements    6
+4.3    Software Quality Attributes    6
+5    OTHER REQUIREMENTS    7
+APPENDIX A – DATA DICTIONARY    8
+APPENDIX B - GROUP LOG    9
+
+
+
+Revisions
+Version
+Primary Author(s)
+Description of Version
+Date Completed
+Draft Type and Number
+Full Name
+Information about the revision. This table does not need to be filled in whenever a document is touched, only when the version is being upgraded.
+00/00/00
+
+
+# Introduction
+### Document Purpose:
+Wellness Support Center (WSC) is a web application that allows its users to run features containing medical information resources 
+<br>
+### Product Scope
+
+Many individuals initially experiencing changes in health are not always equipped with the knowledge of treatment pathways. The Wellness Support Center is a hub for health information resources. By utilizing the power of data science the WSC benefits individuals looking to facilitate some of the legwork within health care. It provides users with the functionality to diagnose symptoms and provides the resources to efficiently continue investigating health issues.
+
+Each user has the ability to log in and is provided access to supervised learning models. The functionality of providing queries to our symptom classifier helps users identify unknown health issues. Our health clinic recommendation system allows for a pertinent professional to now be contacted for further consultation. Thus far these features should not be considered and are not substitute for professional advice.
+
+<br>
+
+### Intended Audience and Document Overview
+This wiki works to cover the main perspective of the document i.e documentation. This documentation is focused on breaking the section down to better illustrate the purpose and functioning of the application. The requirements are considered in the beginning and then the steps are broken down to achieve the required application.
+
+
+
+References and Acknowledgments
+https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document
+https://krazytech.com/projects/sample-software-requirements-specificationsrs-report-airline-database 
+<br>
+
+# 2 Overall Description
+## 2.1 Product Overview
+
+A unique approach to interface between statistical classifiers, the founding idea of Wellness Support Center is closely paralleled to the likes of WebMD. It stands to be a hub for various health-related information resources. This application however is self-contained, and corresponds only to itself. The entirety of WSC as a web application consists of just three main components; a client, server, and database.
+
+
+### 2.1.1 The Client
+The client acts in the form of a dynamic web page. User experience and input is made more interactive through standard styling techniques. Once logged in, a user is given a selection of features in order to submit queries on existing supervised learning agents.
+ 
+### 2.1.2 The Server
+Interactions with a user is the largest task within WSC, for the purpose of dealing with serialized learning agents, the micro-framework Flask was chosen. Flask is responsible for handling all incoming requests between client and database and just to the client alone. This unique framework allowed the inclusion of many helpful libraries to facilitate workflow.
+
+### 2.1.3 The Database
+The current database utilizes the sqlite library for a lightweight yet effective SQL database. This is where user accounts are stored. The accompanying result vectors from model queries are also stored within different tables of the database with a user identifier as a key amongst tables.
+
+## 2.2 Product Functionality 
+The Wellness Support Center is a website that lets user:
+Find nearby hospitals.
+Check their symptoms for a potential disease.
+Use ML to identify any medicines if a user enters a picture of it.
+Design and Implementation Constraints
+
+# 3 Specific Requirements
+## 3.1 External Interface Requirements
+### 3.1.1 User Interfaces
+Login/Sign-up page, feature selection page, feature input pages, result pages.
+
+### ID: UIR1
+Initial login/sign-up page:
+Description: A user arriving at the hosted landing page will be prompted to sign up or use an existing log-in. <br>
+Rationale: For the allowed use of model queries. <br>
+Dependency: None
+<br>
+
+### ID:UIR2
+Main page:
+Description: Given a user has successfully logged in, they will be prompted to review previously administered outputs as well as select a feature to query. <br>
+Rationale: For the user to select application functionalities. <br>
+Dependency: UIR1
+<br>
+
+### ID:UIR3
+Model page:
+Description: Given a user selects a specific model to use, this provides them the appropriate input means and acts to display model output. <br>
+Rationale: In order for the user to interact with models. <br>
+Dependency: UIR2
+<br> 
+
+### ID:UIR4
+Clinician Recommendation page:
+Description: Given a user has recently or at one point successfully used the diagnosing feature, a doctor office recommendation is displayed after. <br>
+Rationale: For the user to have a start point in locating the appropriate clinician. <br>
+Dependency: UIR3
+<br>
+
+### ID:UIR5
+Overview page: 
+Description: A summary of past recommendations and model results for user to reference <br>
+Rationale: In order to retrieve past executed episodes <br>
+Dependency: UIR4
+<br>
+
+## 3.2 Functional Requirements
+### ID: FR1
+User Registration
+Description: Given a user has navigated to the landing page for the first time, they must create a user log-in. <br>
+Rationale: For access to site login. <br>
+Dependency:None
+<br>
+
+### ID: FR2
+User Log-in
+Description: Given a user has created a log-in, they must be provided input fields to be validated by database values <br>
+Rationale: To receive access to application feature functionalities <br>
+Dependency: FR1
+<br>
+
+### ID: FR3
+Diagnosing Feature
+Description: Users select from a range of possible symptoms. This information is then used to query a decision tree model. <br>
+Rationale: In order for a user to receive medical information of possible disease <br>
+Dependency: FR2
+<br>
+
+### ID: FR4
+Pill Classification Feature
+Description: Users may submit personal images of their own or a found pills in order to receive information on its use and side effects. <br>
+Rationale: In order for the user to identify medication <br>
+Dependency: FR2
+<br>
+
+### ID: FR5
+Clinician Recommendation
+Description: Given users have successfully completed the Diagnosing Feature  it will prompt a search for clinician with most skill relative to the prognosis given. <br>
+Rationale: To find the next possible treatment pathway of a user <br>
+Dependency: FR3
+<br>
+…
+
+Use Case Model
+TO DO: Provide a use case diagram that will encapsulate the entire system and all actors. 
+
+
