@@ -189,7 +189,7 @@ Rationale: To find the next possible treatment pathway of a user <br>
 Dependency: FR3
 <br>
 …
-
+![](Images/ucd.png)
 Use Case Model
 ![](Images/ucd.png)
 
