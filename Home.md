@@ -23,7 +23,7 @@ Angel Valdez
 <e-mail>
 
 Instructor:
-Dr Alex Lui
+Dr. Alex Lui
 Course:
 CSCI 150
 Lab Section:
@@ -40,7 +40,7 @@ REVISIONS    II
 1.1    Document Purpose    1
 1.2    Product Scope    1
 1.3    Intended Audience and Document Overview     1
-1.4    Definitions, Acronyms and Abbreviations    1
+1.4    Definitions, Acronyms, and Abbreviations    1
 1.5    Document Conventions    1
 1.6    References and Acknowledgments    2
 2    OVERALL DESCRIPTION    2
@@ -98,22 +98,22 @@ https://krazytech.com/projects/sample-software-requirements-specificationsrs-rep
 # 2 Overall Description
 ## 2.1 Product Overview
 
-A unique approach to interface between statistical classifiers, the founding idea of Wellness Support Center is closely paralleled to the likes of WebMD. It stands to be a hub for various health-related information resources. This application however is self-contained, and corresponds only to itself. The entirety of WSC as a web application consists of just three main components; a client, server, and database.
+A unique approach to the interface between statistical classifiers, the founding idea of the Wellness Support Center is closely paralleled to the likes of WebMD. It stands to be a hub for various health-related information resources. This application however is self-contained and corresponds only to itself. The entirety of WSC as a web application consists of just three main components; a client, server, and database.
 
 
 ### 2.1.1 The Client
-The client acts in the form of a dynamic web page. User experience and input is made more interactive through standard styling techniques. Once logged in, a user is given a selection of features in order to submit queries on existing supervised learning agents.
+The client acts in the form of a dynamic web page. User experience and input are made more interactive through standard styling techniques. Once logged in, a user is given a selection of features in order to submit queries on existing supervised learning agents.
  
 ### 2.1.2 The Server
-Interactions with a user is the largest task within WSC, for the purpose of dealing with serialized learning agents, the micro-framework Flask was chosen. Flask is responsible for handling all incoming requests between client and database and just to the client alone. This unique framework allowed the inclusion of many helpful libraries to facilitate workflow.
+Interactions with a user are the largest task within WSC, for the purpose of dealing with serialized learning agents, the micro-framework Flask was chosen. Flask is responsible for handling all incoming requests between the client and the database and just to the client alone. This unique framework allowed the inclusion of many helpful libraries to facilitate workflow.
 
 ### 2.1.3 The Database
-The current database utilizes the sqlite library for a lightweight yet effective SQL database. This is where user accounts are stored. The accompanying result vectors from model queries are also stored within different tables of the database with a user identifier as a key amongst tables.
+The current database utilizes the SQLite library for a lightweight yet effective SQL database. This is where user accounts are stored. The accompanying result vectors from model queries are also stored within different tables of the database with a user identifier as a key amongst tables.
 
 ## 2.2 Product Functionality 
 The Wellness Support Center is a website that lets user:
 Find nearby hospitals.
-Check their symptoms for a potential disease.
+Check their symptoms for potential disease.
 Use ML to identify any medicines if a user enters a picture of it.
 Design and Implementation Constraints
 
@@ -145,7 +145,7 @@ Dependency: UIR2
 
 ### ID:UIR4
 Clinician Recommendation page:
-Description: Given a user has recently or at one point successfully used the diagnosing feature, a doctor office recommendation is displayed after. <br>
+Description: Given a user has recently or at one point successfully used the diagnosing feature, a doctor's office recommendation is displayed after. <br>
 Rationale: For the user to have a start point in locating the appropriate clinician. <br>
 Dependency: UIR3
 <br>
@@ -162,7 +162,7 @@ Dependency: UIR4
 User Registration
 Description: Given a user has navigated to the landing page for the first time, they must create a user log-in. <br>
 Rationale: For access to site login. <br>
-Dependency:None
+Dependency: None
 <br>
 
 ### ID: FR2
@@ -181,14 +181,14 @@ Dependency: FR2
 
 ### ID: FR4
 Pill Classification Feature
-Description: Users may submit personal images of their own or a found pills in order to receive information on its use and side effects. <br>
+Description: Users may submit personal images of their own or found pills in order to receive information on their use and side effects. <br>
 Rationale: In order for the user to identify medication <br>
 Dependency: FR2
 <br>
 
 ### ID: FR5
 Clinician Recommendation
-Description: Given users have successfully completed the Diagnosing Feature  it will prompt a search for clinician with most skill relative to the prognosis given. <br>
+Description: Given users have successfully completed the Diagnosing Feature it will prompt a search for clinicians with the most skill relative to the prognosis given. <br>
 Rationale: To find the next possible treatment pathway of a user <br>
 Dependency: FR3
 <br>
