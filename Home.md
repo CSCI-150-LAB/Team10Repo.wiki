@@ -34,31 +34,31 @@ Date:
 November 2, 2020
 Contents
  
-CONTENTS    II
-REVISIONS    II
-1    INTRODUCTION    1
-1.1    Document Purpose    1
-1.2    Product Scope    1
-1.3    Intended Audience and Document Overview     1
-1.4    Definitions, Acronyms, and Abbreviations    1
-1.5    Document Conventions    1
-1.6    References and Acknowledgments    2
-2    OVERALL DESCRIPTION    2
-2.1    Product Overview    2
-2.2    Product Functionality    3
-2.3    Design and Implementation Constraints    3
-2.4    Assumptions and Dependencies    3
-3    SPECIFIC REQUIREMENTS    4
-3.1    External Interface Requirements    4
-3.2    Functional Requirements    4
-3.3    Use Case Model    5
-4    OTHER NON-FUNCTIONAL REQUIREMENTS    6
-4.1    Performance Requirements    6
-4.2    Safety and Security Requirements    6
-4.3    Software Quality Attributes    6
-5    OTHER REQUIREMENTS    7
-APPENDIX A – DATA DICTIONARY    8
-APPENDIX B - GROUP LOG    9
+CONTENTS    II<br>
+REVISIONS    II<br>
+1    INTRODUCTION    1<br>
+1.1    Document Purpose    1<br>
+1.2    Product Scope    1<br>
+1.3    Intended Audience and Document Overview     1<br>
+1.4    Definitions, Acronyms, and Abbreviations    1<br>
+1.5    Document Conventions    1<br>
+1.6    References and Acknowledgments    2<br>
+2    OVERALL DESCRIPTION    2<br>
+2.1    Product Overview    2<br>
+2.2    Product Functionality    3<br>
+2.3    Design and Implementation Constraints    3<br>
+2.4    Assumptions and Dependencies    3<br>
+3    SPECIFIC REQUIREMENTS    4<br>
+3.1    External Interface Requirements    4<br>
+3.2    Functional Requirements    4<br>
+3.3    Use Case Model    5<br>
+4    OTHER NON-FUNCTIONAL REQUIREMENTS    6<br>
+4.1    Performance Requirements    6<br>
+4.2    Safety and Security Requirements    6<br>
+4.3    Software Quality Attributes    6<br>
+5    OTHER REQUIREMENTS    7<br>
+APPENDIX A – DATA DICTIONARY    8<br>
+APPENDIX B - GROUP LOG    9<br>
 
 
 
