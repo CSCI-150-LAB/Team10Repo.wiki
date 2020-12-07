@@ -27,8 +27,7 @@ Lab Section:
 Section 2 - Thursday (3:30 - 4:20PM)<br>
 Teaching Assistant:
 Joshly Johnson<br>
-Date:
-November 2, 2020<br>
+
 Contents
  
 CONTENTS    II<br>
