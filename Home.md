@@ -191,6 +191,6 @@ Dependency: FR3
 …
 
 Use Case Model
-![](Team10Repo/Use%20case%20diagram.png)
+![](Images/Use%20case%20diagram.png)
 
 
