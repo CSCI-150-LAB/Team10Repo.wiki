@@ -20,15 +20,15 @@ Angel Valdez
 <e-mail>
 
 Instructor:
-Dr. Alex Lui
+Dr. Alex Lui<br>
 Course:
-CSCI 150
+CSCI 150<br>
 Lab Section:
-Section 2 - Thursday (3:30 - 4:20PM)
+Section 2 - Thursday (3:30 - 4:20PM)<br>
 Teaching Assistant:
-Joshly Johnson
+Joshly Johnson<br>
 Date:
-November 2, 2020
+November 2, 2020<br>
 Contents
  
 CONTENTS    II<br>
