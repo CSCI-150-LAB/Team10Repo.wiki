@@ -191,6 +191,6 @@ Dependency: FR3
 …
 
 Use Case Model
-TO DO: Provide a use case diagram that will encapsulate the entire system and all actors. 
+![](Team10Repo/Use%20case%20diagram.png)
 
 
