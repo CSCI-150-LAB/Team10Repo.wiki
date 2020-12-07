@@ -32,7 +32,7 @@ Contents
  
 CONTENTS    II<br>
 REVISIONS    II<br>
-1    [INTRODUCTION]    <br>
+1    [Introduction]    <br>
 1.1    Document Purpose    1<br>
 1.2    Product Scope    1<br>
 1.3    Intended Audience and Document Overview     1<br>
