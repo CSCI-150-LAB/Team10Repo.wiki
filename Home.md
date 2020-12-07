@@ -1,7 +1,4 @@
-Software Requirements Specification
-for
-Wellness Support Center
- 
+# Software Requirements Specification for Wellness Support Center
 
 
 Prepared by <br>
