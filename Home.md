@@ -189,8 +189,8 @@ Rationale: To find the next possible treatment pathway of a user <br>
 Dependency: FR3
 <br>
 …
-![](Images/ucd.png)
+
 Use Case Model
-![](Images/ucd.png)
+[[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/ucd.png]]
 
 
