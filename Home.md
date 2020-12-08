@@ -216,4 +216,4 @@ This is a web application, so the requirement is a browser, preferably Google Ch
 Machine Learning Model![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/mlSequence.png)
 
 # Sequence Diagrams
-Google Map API![[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/SD.png]]
+Google Map API[[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/SD.png]]
