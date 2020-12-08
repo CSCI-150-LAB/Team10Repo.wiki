@@ -206,8 +206,8 @@ Password must have at least 8 characters long with at least one uppercase letter
 # Use Case Model
 [[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/ucd.png]]
 
-Class Diagram
+# Class Diagram
 ![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/wscClass.png)
 
-Sequence Diagrams
+# Sequence Diagrams
 Machine Learning Model![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/mlSequence.png)
