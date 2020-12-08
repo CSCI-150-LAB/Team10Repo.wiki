@@ -196,7 +196,7 @@ This is a web application, so the requirement is a browser, preferably Google Ch
 - visual studio code
 <br>
 ##  4.2 Safety and Security Requirements
-- Password must have at least 8 characters long with at least one uppercase letter, one lowercase letter, one number, and one unique symbol 
+Password must have at least 8 characters long with at least one uppercase letter, one lowercase letter, one number, and one unique symbol 
 
  
 
