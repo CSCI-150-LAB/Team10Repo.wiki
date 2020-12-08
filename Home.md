@@ -58,17 +58,6 @@ APPENDIX B - GROUP LOG    <br>
 
 
 
-Revisions
-Version
-Primary Author(s)
-Description of Version
-Date Completed
-Draft Type and Number
-Full Name
-Information about the revision. This table does not need to be filled in whenever a document is touched, only when the version is being upgraded.
-00/00/00
-
-
 # Introduction
 ### Document Purpose:
 Wellness Support Center (WSC) is a web application that allows its users to run features containing medical information resources 
