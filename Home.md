@@ -199,7 +199,7 @@ This is a web application, so the requirement is a browser, preferably Google Ch
 
 ## 4.2 Safety and Security Requirements
 <br>
-Password must have at least 8 characters long with at least one uppercase letter, one lowercase letter, one number, and one unique symbol 
+ -Signup Password must have at least 8 characters long with at least one uppercase letter, one lowercase letter, one number, and one unique symbol 
 
  
 
