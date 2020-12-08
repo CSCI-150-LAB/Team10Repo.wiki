@@ -16,8 +16,8 @@ Vraj Mistry
 109951458
 mistryvraj98@mail.fresnostate.edu <br>
 Angel Valdez
-<student #>
-<e-mail>
+109388402
+angelv8@mail.fresnostate.edu
 
 Instructor:
 Dr. Alex Lui<br>
