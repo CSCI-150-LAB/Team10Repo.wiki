@@ -87,7 +87,7 @@ This wiki works to cover the main perspective of the document i.e documentation.
 
 
 References and Acknowledgments
-https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document <br>
+https://www.perforce.com/blog/alm/how-write-software-requirements-specification-srs-document
 https://krazytech.com/projects/sample-software-requirements-specificationsrs-report-airline-database 
 <br>
 
@@ -96,8 +96,6 @@ https://krazytech.com/projects/sample-software-requirements-specificationsrs-rep
 
 A unique approach to the interface between statistical classifiers, the founding idea of the Wellness Support Center is closely paralleled to the likes of WebMD. It stands to be a hub for various health-related information resources. This application however is self-contained and corresponds only to itself. The entirety of WSC as a web application consists of just three main components; a client, server, and database.
 
-
-[[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/csm.png]]
 
 ### 2.1.1 The Client
 The client acts in the form of a dynamic web page. User experience and input are made more interactive through standard styling techniques. Once logged in, a user is given a selection of features in order to submit queries on existing supervised learning agents.
@@ -200,9 +198,14 @@ This is a web application, so the requirement is a browser, preferably Google Ch
 <br>
 
 ## 4.2 Safety and Security Requirements
-- Signup Password must have at least 8 characters long with at least one uppercase letter, one lowercase letter, one number, and one unique symbol 
+<br>
+### NFR 2: Password must have at least 8 characters long with at least one uppercase letter, one lowercase letter, one number, and one unique symbol 
 
- 
+## 4.3    Software Quality Attributes   
+<br>
+
+### NFR 3: Symptom list presented as a scroll capable checkbox form
+
 
 
 
@@ -215,4 +218,5 @@ This is a web application, so the requirement is a browser, preferably Google Ch
 # Sequence Diagrams
 Machine Learning Model![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/mlSequence.png)
 
-Google Map API[[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/SD.png]]
+# Sequence Diagrams
+Google Map API![[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/SD.png]]
