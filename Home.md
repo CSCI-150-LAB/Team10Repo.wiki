@@ -214,4 +214,4 @@ Password must have at least 8 characters long with at least one uppercase letter
 Machine Learning Model![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/mlSequence.png)
 
 # Sequence Diagrams
-[[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/SD.png]]
+Google Map API![[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/SD.png]]
