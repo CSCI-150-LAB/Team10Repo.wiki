@@ -193,7 +193,8 @@ Dependency: FR3
 This is a web application, so the requirement is a browser, preferably Google Chrome, because all the testing of the front-end was done on it. The IDE we used is Visual Studio Code. Software requirements are:
 - Anaconda Navigator 
 - Python 3.7
-- visual studio code
+- Visual studio code
+- SQLlite
 <br>
 ## 4.2 Safety and Security Requirements
 <br>
