@@ -96,11 +96,10 @@ Interactions with a user are the largest task within WSC, for the purpose of dea
 The current database utilizes the SQLite library for a lightweight yet effective SQL database. This is where user accounts are stored. The accompanying result vectors from model queries are also stored within different tables of the database with a user identifier as a key amongst tables.
 
 ## 2.2 Product Functionality 
-The Wellness Support Center is a website that lets user:
-Find nearby hospitals.
-Check their symptoms for potential disease.
-Use ML to identify any medicines if a user enters a picture of it.
-Design and Implementation Constraints
+The Wellness Support Center is a website that lets user: <br>
+Find nearby hospitals. <br>
+Check their symptoms for potential disease.<br>
+Use ML model to identify any medicines once the user uploads the picture.
 
 # 3 Specific Requirements
 ## 3.1 External Interface Requirements
