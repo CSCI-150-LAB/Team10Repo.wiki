@@ -195,3 +195,7 @@ Use Case Model
 
 Class Diagram
 ![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/wscClass.png)
+
+Sequence Diagrams
+Machine Learning Model
+![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/wscClass.png)
