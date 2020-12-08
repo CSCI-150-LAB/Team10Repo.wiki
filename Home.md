@@ -197,19 +197,16 @@ This is a web application, so the requirement is a browser, preferably Google Ch
 - SQLlite
 <br>
 
-## 4.2 Safety and Security Requirements
+## 4.2 <br>
+Safety and Security Requirements
 <br>
 ### NFR 2: Password must have at least 8 characters long with at least one uppercase letter, one lowercase letter, one number, and one unique symbol 
 
-## 4.3    Software Quality Attributes   
+## 4.3    Software Quality Attributes   <br>
+
+### NFR 3: <br>
+Symptom list presented as a scroll capable checkbox form
 <br>
-
-### NFR 3: Symptom list presented as a scroll capable checkbox form
-
-## 4.4 Operating System compatibility:
-
-### NFR 2: Description: The application needs to be able to deploy to both Windows and MacOS. In order for the application to be available to users of both operating systems.
-
 
 
 # Use Case Model
