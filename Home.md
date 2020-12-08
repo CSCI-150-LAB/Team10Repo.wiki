@@ -67,6 +67,7 @@ Wellness Support Center (WSC) is a web application that allows its users to run 
 Many individuals initially experiencing changes in health are not always equipped with the knowledge of treatment pathways. The Wellness Support Center is a hub for health information resources. By utilizing the power of data science the WSC benefits individuals looking to facilitate some of the legwork within health care. It provides users with the functionality to diagnose symptoms and provides the resources to efficiently continue investigating health issues.
 
 Each user has the ability to log in and is provided access to supervised learning models. The functionality of providing queries to our symptom classifier helps users identify unknown health issues. Our health clinic recommendation system allows for a pertinent professional to now be contacted for further consultation. Thus far these features should not be considered and are not substitute for professional advice.
+The data sets were acquired from public sources; for pill classification the pill image data came from the national library of medicine https://lhncbc.nlm.nih.gov/news/pill-image-collection-available-open-access-download, For the diagnosing feature we acquired a symptom-disease data set from: https://www.kaggle.com/data/55703
 
 <br>
 
