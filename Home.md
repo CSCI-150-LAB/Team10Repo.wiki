@@ -193,4 +193,5 @@ Dependency: FR3
 Use Case Model
 [[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/ucd.png]]
 
-
+Class Diagram
+![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/wscClass.png)
