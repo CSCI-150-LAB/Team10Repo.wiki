@@ -97,9 +97,9 @@ The current database utilizes the SQLite library for a lightweight yet effective
 
 ## 2.2 Product Functionality 
 The Wellness Support Center is a website that lets user: <br>
-Find nearby hospitals. <br>
-Check their symptoms for potential disease.<br>
-Use ML model to identify any medicines once the user uploads the picture.
+#Find nearby hospitals. <br>
+#Check their symptoms for potential disease.<br>
+#Use ML model to identify any medicines once the user uploads the picture.
 
 # 3 Specific Requirements
 ## 3.1 External Interface Requirements
