@@ -188,7 +188,18 @@ Description: Given users have successfully completed the Diagnosing Feature it w
 Rationale: To find the next possible treatment pathway of a user <br>
 Dependency: FR3
 <br>
-…
+# 4. OTHER NON-Functional Requirements 
+## 4.1 Performance Requirements 
+This is a web application, so the requirement is a browser, preferably Google Chrome, because all the testing of the front-end was done on it. The IDE we used is Visual Studio Code. Software requirements are:
+- Anaconda Navigator 
+- Python 3.7
+- visual studio code
+##4.2 Safety and Security Requirements
+- Password must have at least 8 characters long with at least one uppercase letter, one lowercase letter, one number, and one unique symbol 
+
+ 
+
+
 
 Use Case Model
 [[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/ucd.png]]
