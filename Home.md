@@ -206,6 +206,9 @@ This is a web application, so the requirement is a browser, preferably Google Ch
 
 ### NFR 3: Symptom list presented as a scroll capable checkbox form
 
+## 4.4 Operating System compatibility:
+
+### NFR 2: Description: The application needs to be able to deploy to both Windows and MacOS. In order for the application to be available to users of both operating systems.
 
 
 
