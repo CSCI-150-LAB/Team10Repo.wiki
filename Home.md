@@ -85,7 +85,7 @@ https://krazytech.com/projects/sample-software-requirements-specificationsrs-rep
 
 A unique approach to the interface between statistical classifiers, the founding idea of the Wellness Support Center is closely paralleled to the likes of WebMD. It stands to be a hub for various health-related information resources. This application however is self-contained and corresponds only to itself. The entirety of WSC as a web application consists of just three main components; a client, server, and database.
 
-
+[[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/csm.png]]
 ### 2.1.1 The Client
 The client acts in the form of a dynamic web page. User experience and input are made more interactive through standard styling techniques. Once logged in, a user is given a selection of features in order to submit queries on existing supervised learning agents.
  
