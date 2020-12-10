@@ -205,7 +205,7 @@ Symptom list presented as a scroll capable checkbox form
 ![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/wscClass.png)
 
 # Sequence Diagrams
-Machine Learning Model![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/mlSequence.png)
+Machine Learning Model![](https://github.com/CSCI-150-LAB/Team10Repo/blob/master/mlSeq.png)
 
 # Sequence Diagrams
 Google Map API[[https://github.com/CSCI-150-LAB/Team10Repo/blob/master/Images/SD.png]]
